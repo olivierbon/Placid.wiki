@@ -12,4 +12,4 @@
 ### [Events](https://github.com/alecritson/Placid/wiki/Events)
 
 ### Examples
-Be back soon!
+- Be back soon!
