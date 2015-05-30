@@ -27,12 +27,12 @@ Within this template you will have access to a variable `{{ response }}` which w
 **Colspan**  
 This is how many columns you want the widget to span, default is 1
 
-**Request**
+**Request**  
 Select the request you want to get the response from, at the moment you can't add config on the fly, I'm not really sure if it's possible on a template level but maybe something for the future...so right now it will just take the request as it is set up in the template. So if you need something more refined it might be worth duplicating the request specifically for the widget.
 
 Whatever the name of the request is, will be the heading for the widget.
 
-**Template**
+**Template**   
 Select the template you wish to display in your widget panel. 
 
 Then save the widget and it will appear in your dashboard
