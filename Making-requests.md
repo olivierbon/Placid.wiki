@@ -14,13 +14,16 @@ This is the main placid variable, use this to get the data from the request
 
 ```twig
 {% set options = {
-  segments : 'some/path',
+  path : 'some/path',
   method : 'GET',
   cache : true,
   duration : 50000,
   query : {
     limit : 5,
     category : 'web-design'
+  },
+  headers : {
+  	Authorization : 'Bearer some-token-goes-here'
   }
 } %}
 ```

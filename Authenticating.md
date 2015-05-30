@@ -13,3 +13,5 @@ Placid now supports access tokens that get added to requests, even if you are us
 To create an access token, simply click 'Add access token', fill out the two fields on the edit screen and save.
 
 Once you have done this you will be able to select the token when you edit a request. This token will then be attached every time that request is called.
+
+**All access tokens now get sent through the request headers, this is better for security**, so if you have chosen an access token when creating a request, you **do not** need to manually add it in the headers table.
