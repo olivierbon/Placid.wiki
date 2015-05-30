@@ -9,7 +9,12 @@ This wiki will tell you all you need to know about Placid and how to use it.
 1. [Making requests in twig](https://github.com/alecritson/Placid/wiki/Making-requests)
 2. [AJAX Requests](https://github.com/alecritson/Placid/wiki/Requesting-with-AJAX)
 
-### [Events](https://github.com/alecritson/Placid/wiki/Events)
+### Events
+1. [onBeforeRequest](https://github.com/alecritson/Placid/wiki/Events)
+1. [onAfterRequest](https://github.com/alecritson/Placid/wiki/Events)
+
+### Widgets
+1. [Creating a widget](https://github.com/alecritson/Placid/wiki/Widgets)
 
 ### Examples
 - Be back soon!
