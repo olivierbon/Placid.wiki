@@ -1,3 +1,5 @@
+[Widgets](http://itsalec.co.uk/images/placid_dashboard.jpg)
+
 You can set widgets to your dashboard based on requests you have set up in Placid, to get this to work properly it does require you to create some extra templates, but this means you get even greater flexibility.
 
 Creating a widget is a `3` step process.
