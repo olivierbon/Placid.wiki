@@ -16,5 +16,8 @@
 ### Widgets
 1. [Creating a widget](https://github.com/alecritson/Placid/wiki/Widgets)
 
+### Using Placid in your plugins
+1. [Creating requests](https://github.com/alecritson/Placid/wiki/Create-request-in-your-plugin)
+
 ### Examples
 - Be back soon!
