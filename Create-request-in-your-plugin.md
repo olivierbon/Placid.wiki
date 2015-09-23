@@ -10,5 +10,5 @@ $config = array(
 	)
 );
 
-$response = craft()->placid_request->request(null, $config);
+$response = craft()->placid_requests->request(null, $config);
 ```
