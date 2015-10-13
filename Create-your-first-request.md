@@ -2,13 +2,13 @@
 
 Once you have installed Placid you will be able to access it's area via the navigation at the top of the admin area.  
 
-![Create request](http://itsalec.co.uk/images/placid_1.5.0.jpg)  
+![Create request](http://itsalec.co.uk/images/placid-requests.jpg)  
 
 Placid comes preloaded with a dribbble shots api request which you can use straight away. For more info on using Placid in your templates, refer to Getting requests.
 
 Click Add request to add a new request.
 
-![Create request](http://alecritson.co.uk/images/content/projects/placid-new-request.jpg)  
+![Create request](http://itsalec.co.uk/images/placid_1.5.0.jpg)  
 
 If you are using the OAuth plugin and you have set up your providers, you will see an Authentication drop down, where you will be able to select how you wish to authenticate the request.
 
