@@ -15,6 +15,7 @@ If you are using the OAuth plugin and you have set up your providers, you will s
 - Name - The name of your request
 - Handle - The handle used in templates (self generating)
 - Url - This is the full url of the API you are targeting, including any file extentions i.e. .com/1.1/statuses/mentions_timeline.json
-- Params - List params, each row is a new key and value which gets attached to each request 
+- Cache request - Whether or not to cache request
+- Query string - List query parameters, each row is a new key and value which gets attached to each request 
 
 Once you have filled out the required fields, click save and it will appear in the listing
