@@ -2,7 +2,7 @@
 
 Once you have installed Placid you will be able to access it's area via the navigation at the top of the admin area.  
 
-![Create request](http://alecritson.co.uk/images/content/projects/placid-requests-1.jpg)  
+![Create request](http://itsalec.co.uk/images/placid_1.5.0.jpg)  
 
 Placid comes preloaded with a dribbble shots api request which you can use straight away. For more info on using Placid in your templates, refer to Getting requests.
 
