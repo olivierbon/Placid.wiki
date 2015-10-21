@@ -4,7 +4,7 @@ Once you have set up your request in the admin area you'll be able to display th
 This is the main placid variable, use this to get the data from the request 
 
 ```twig
-{% set timeline = craft.placid.request('twitterFeed') %}
+{% set timeline = craft.placid.request('twitterFeed', options) %}
 {% for tweet in timeline %}
   {{ tweet.text }}
 {% endfor %}
