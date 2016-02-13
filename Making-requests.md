@@ -5,7 +5,7 @@ This is the main placid variable, use this to get the data from the request
 
 ```twig
 {% set timeline = craft.placid.request('twitterFeed', options) %}
-{% for tweet in timeline %}
+{% for tweet in timeline.data %}
   {{ tweet.text }}
 {% endfor %}
 ```
