@@ -5,6 +5,10 @@ This is the main placid variable, use this to get the data from the request
 
 ```twig
 {% set timeline = craft.placid.request('twitterFeed', options) %}
+
+{# Get the http status code that was sent from Twitter #}
+{{ timeline.status }}
+
 {% for tweet in timeline.data %}
   {{ tweet.text }}
 {% endfor %}
@@ -27,3 +31,30 @@ This is the main placid variable, use this to get the data from the request
   }
 } %}
 ```
+
+**New in 1.8.121**
+
+You can now set dynamic segments within your requests, for example. If the url for your request looks like this:
+
+```
+http://someapi.com/posts/{foo}/tagged/{bar}
+```
+
+You can do this in your template:
+
+```twig
+{% set request = craft.placid.request('recipes', {
+   segments: {
+    foo: 'hello',
+    bar: 'cello'
+   }
+}) %}
+```
+
+Your url now looks like this:
+
+```
+http://someapi.com/posts/hello/tagged/cello
+```
+
+>Neat!
